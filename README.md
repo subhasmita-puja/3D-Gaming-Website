@@ -46,15 +46,6 @@ This is a futuristic **3D Gaming Website** featuring stunning scroll-based trans
 
 ---
 
-## 📽️ Screen Recording
-
-> 🎥 Click below to watch a full walkthrough of the 3D animation effects in action:
-
-</a> • 🎥 <a href="./public/screen-recording/Screen Recording 2025-06-18 151151.mp4">Watch Demo Video</a>
-
-
----
-
 ## 🖼️ Screenshots
 
 | Landing Section | Animated Scroll | Game UI |
